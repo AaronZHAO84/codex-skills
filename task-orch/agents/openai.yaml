@@ -1,0 +1,4 @@
+interface:
+  display_name: "TaskOrch"
+  short_description: "Start tasks with Superpowers and optional Murpick"
+  default_prompt: "Use TaskOrch to start this task, select the minimum necessary workflow, and report progress and evidence."
